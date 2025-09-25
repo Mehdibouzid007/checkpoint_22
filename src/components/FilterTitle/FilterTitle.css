@@ -1,0 +1,25 @@
+.filter-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.filter-title input {
+	padding: 6px 8px;
+	width: 220px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.filter-title label {
+	font-size: 14px;
+}
+
+.filter-title input:focus {
+	outline: none;
+	border-color: #6c63ff;
+	box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+

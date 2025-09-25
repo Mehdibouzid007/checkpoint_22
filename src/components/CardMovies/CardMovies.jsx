@@ -1,6 +1,7 @@
 // Import des composants React et Bootstrap nécessaires
 import React from 'react';
-import { Card } from 'react-bootstrap';
+import { Card, Button } from 'react-bootstrap';
+import { Link } from 'react-router-dom';
 import './CardMovies.css';
 
 /**
@@ -25,6 +26,9 @@ const CardMovies = ({ movie }) => {
             </div>
             {movie.description}
           </Card.Text>
+          <Link to={`/movies/${movie.id}`}>
+            <Button variant="primary">Details</Button>
+          </Link>
         </Card.Body>
       </Card>
     </div>
